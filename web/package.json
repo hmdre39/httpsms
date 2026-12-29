@@ -53,6 +53,11 @@
     "vuex": "^3.6.2",
     "webpack": "^5.102.0"
   },
+  "pnpm": {
+    "overrides": {
+      "node-forge": ">=1.5.0"
+    }
+  },
   "devDependencies": {
     "@babel/eslint-parser": "^7.27.5",
     "@commitlint/cli": "^20.1.0",
